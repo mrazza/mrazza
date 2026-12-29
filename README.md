@@ -14,3 +14,7 @@
 - **[path-data](https://github.com/mrazza/path-data)** (`C#`, archived) — Real-time HTTP and gRPC API exposing arrival and station data for the PATH rapid transit system.
 - **[gonav](https://github.com/mrazza/gonav)** (`Go`, archived) — Reverse-engineered Source Engine binary `.nav` mesh parser with quadtree spatial lookups and A* pathfinding.
 - **[fujitsu-ar-reg1u](https://github.com/mrazza/fujitsu-ar-reg1u)** (`Hardware / IR`) — Reverse-engineered infrared pulse timing and 128-bit command protocol specification for Fujitsu mini-split remotes.
+
+---
+
+[View all repositories →](https://github.com/mrazza?tab=repositories)
